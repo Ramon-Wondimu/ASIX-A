@@ -1,0 +1,62 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Consolas, monospace, sans-serif;
+}
+
+.blue,
+.yellow,
+.red {
+    padding: 1em;
+}
+
+.blue {
+    background-color: rgb(0, 0, 255);
+}
+
+.yellow {
+    background-color: rgb(255, 255, 0);
+}
+
+.red {
+    background-color: rgb(255, 0, 0);
+    border: 3px solid rgb(0, 0, 0);
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+
+.yellow{
+    position: absolute;
+    bottom:10px;
+    right: 10px;
+}
+
+.cards{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+
+}
+
+.card >div:first-child {
+    background-color: rgb(0, 0, 255);
+    color: rgb(255, 255, 255);
+    padding: 1em;
+}
+
+
+.card >div:last-child {
+    background-color: rgb(255, 255, 0);
+    color: rgb(0, 0, 0);
+    padding: 1em;
+}
+

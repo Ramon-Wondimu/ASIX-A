@@ -1,0 +1,53 @@
+
+html {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px; 
+}
+
+
+body, p, a, h1, h2, h3, header, footer {
+  font-size: 1.1rem;
+}
+
+
+h3 {
+  font-size: 1.3rem;
+}
+
+
+header, footer {
+  background-color: rgb(84, 120, 193);
+  color: white;
+  padding: 15px;
+}
+
+
+section {
+  background-color: rgba(210, 223, 251, 0.8);
+  color: rgb(73, 105, 169);
+  padding: 15px;
+  margin: 10px 0;
+}
+
+*/
+section:first-of-child:hover,
+article:hover {
+  background-color: rgb(10, 15, 24);
+  color: white;
+}
+
+
+section:first-of-child:hover *,
+article:hover * {
+  color: white;
+}
+
+
+a:active {
+  color: black;
+}
+
+
+article:last-of-child > p {
+  font-style: italic;
+}

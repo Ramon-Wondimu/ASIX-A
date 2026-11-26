@@ -1,0 +1,58 @@
+/* Importar un reset básico o estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfbf7; /* Tono crema muy suave acorde al diseño */
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Estilos para el encabezado */
+header {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #b59f3b; /* Color dorado/oliva similar al de la imagen */
+  letter-spacing: 1px;
+}
+
+/* Requisito: Contenedores div con efecto parallax */
+.parallax {
+  /* Ruta de la imagen de fondo (ajusta la ruta según tu carpeta de imágenes) */
+  background-image: url('../img/oil-bg.jpg'); 
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+  /* Requisitos de dimensiones dados en el enunciado previo */
+  width: 100vw;
+  height: 20vh;
+}
+
+/* Estilos para las secciones de contenido */
+section {
+  padding: 3rem 10%;
+  background-color: #ffffff;
+}
+
+section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #2c2c2c;
+}
+
+section p {
+  color: #555555;
+  font-size: 1rem;
+}
+}
